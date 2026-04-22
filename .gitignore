@@ -1,0 +1,13 @@
+.DS_Store
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Reproducible DNSSEC/BIND generated artifacts for Q5
+q5_tampering_demo/zones/Kexample.edu.*.private
+q5_tampering_demo/zones/Kexample.edu.*.key
+q5_tampering_demo/zones/dsset-example.edu.
+q5_tampering_demo/zones/example.edu.zone.signed

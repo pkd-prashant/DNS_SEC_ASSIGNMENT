@@ -1,0 +1,14 @@
+services:
+  bind9:
+    image: internetsystemsconsortium/bind9:9.18
+    platform: linux/amd64
+    container_name: q5_tampering_bind9
+    entrypoint: ["/bin/sh", "/etc/bind/entrypoint.sh"]
+    ports:
+      - "127.0.0.1:5300:53/udp"
+      - "127.0.0.1:5300:53/tcp"
+    volumes:
+      - ./named.conf:/etc/bind/named.conf:ro
+      - ./entrypoint.sh:/etc/bind/entrypoint.sh:ro
+      - ./zones:/etc/bind/zones
+    restart: "no"

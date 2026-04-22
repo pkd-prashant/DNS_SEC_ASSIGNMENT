@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+zones/example.edu.zone.signed
+zones/Kexample.edu.*.key
+zones/Kexample.edu.*.private
+zones/dsset-example.edu.
